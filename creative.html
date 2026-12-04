@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collin Nerdahl: creative AI work</title>
+<meta name="description" content="LIKER JOYAL, my AI band: a music video, and how each of its six AI members is made.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://collinnerdahl.com/creative.html">
+<meta property="og:title" content="Collin Nerdahl: creative AI work">
+<meta property="og:url" content="https://collinnerdahl.com/creative.html">
+<meta property="og:image" content="https://collinnerdahl.com/assets/creative/cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#000; --smoke:#17140F; --bone:#EFE9DC; --soft:#D9D2C3; --steel:#8C8F94; --gold:#FFD900; --amber:#E2A542; --blue:#7AA2F7; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { background: var(--ink); color: var(--bone); scroll-behavior: smooth; }
+  body { font-family: "Hanken Grotesk", system-ui, sans-serif; font-weight: 300; font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: var(--bone); text-decoration-color: var(--blue); text-underline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+  video, img { display: block; width: 100%; height: auto; background: var(--smoke); }
+
+
+  .wrap { width: min(72rem, 100% - 2.5rem); margin-inline: auto; }
+  header.top { padding: 1.6rem 0 0; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+  .who { text-decoration: none; font-family: "Cinzel", serif; letter-spacing: .08em; font-size: 1.05rem; }
+  .top nav a { margin-left: 1.4rem; font-size: .95rem; color: var(--soft); }
+
+  h1, h2 { font-family: "Cinzel", serif; font-weight: 500; letter-spacing: .02em; line-height: 1.06; }
+  h1 { font-size: clamp(2.3rem, 5.2vw, 4.4rem); }
+  h2 { font-size: clamp(1.7rem, 3.2vw, 2.6rem); margin-bottom: 1rem; }
+  h3 { font-weight: 500; font-size: 1.05rem; color: var(--amber); margin-bottom: .45rem; }
+  p { color: var(--soft); max-width: 58ch; }
+  p + p { margin-top: .85rem; }
+
+  /* hero: the clip is the headline's partner, not decoration */
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 23rem); gap: clamp(2rem, 6vw, 5.5rem); align-items: center; padding: clamp(2.5rem, 7vw, 5.5rem) 0 2.5rem; }
+  .hero .lede { margin-top: 1.4rem; font-size: clamp(1.1rem, 1.5vw, 1.3rem); color: var(--bone); max-width: 36ch; }
+  .hero .sub { margin-top: 1rem; }
+  .tall { aspect-ratio: 9 / 16; object-fit: cover; border-radius: 3px; }
+  .cap { margin-top: .6rem; font-size: .9rem; color: var(--steel); }
+
+  /* signature: one face carried through six eras, read left to right like a film strip */
+  .eras { list-style: none; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 3px; margin-top: .5rem; }
+  .eras li { position: relative; }
+  .eras img { aspect-ratio: 9 / 16; object-fit: cover; }
+  .eras span { display: block; padding: .55rem .1rem 0; font-size: .88rem; color: var(--soft); }
+  .eras b { display: block; font-weight: 500; color: var(--amber); font-size: .8rem; }
+
+  section.block { padding: clamp(3rem, 8vw, 6rem) 0 0; }
+  .split { display: grid; grid-template-columns: minmax(14rem, 21rem) minmax(0, 1fr); gap: clamp(1.8rem, 5vw, 4.5rem); align-items: start; }
+  .split.flip { grid-template-columns: minmax(0, 1fr) minmax(14rem, 21rem); }
+  .who-did { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; margin-top: 1.6rem; border-top: 1px solid #2a2620; padding-top: 1.3rem; }
+  .who-did ul { list-style: none; }
+  .who-did li { color: var(--soft); padding: .22rem 0; }
+
+  .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem; margin-top: 1.8rem; }
+  .steps li { counter-increment: s; }
+  .steps li::before { content: counter(s); font-family: "Cinzel", serif; font-size: 1.6rem; color: var(--amber); display: block; margin-bottom: .3rem; }
+  .steps video { aspect-ratio: 9 / 16; object-fit: cover; margin-bottom: .7rem; border-radius: 2px; }
+  .steps p { font-size: .98rem; }
+  blockquote { margin-top: .6rem; padding-left: .9rem; border-left: 2px solid var(--blue); color: var(--bone); font-size: .98rem; }
+
+  .song { display: grid; grid-template-columns: minmax(10rem, 15rem) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+  .go { margin-top: 1.4rem; display: inline-block; background: var(--gold); color: #000; font-weight: 500; text-decoration: none; padding: .8rem 1.5rem; border-radius: 2px; }
+  .tools { margin-top: 1rem; color: var(--soft); max-width: 70ch; }
+
+
+
+
+
+
+
+  footer { padding: 0 0 3rem; color: var(--steel); font-size: .92rem; }
+
+  @media (max-width: 760px) {
+    .hero, .split, .split.flip, .song { grid-template-columns: 1fr; }
+    .hero .tall, .split .tall { max-width: 21rem; }
+    .eras { grid-template-columns: repeat(3, 1fr); row-gap: 1.2rem; }
+    .steps { grid-template-columns: 1fr 1fr; }
+    .who-did { grid-template-columns: 1fr; }
+    .top nav a { margin: 0 1.2rem 0 0; }
+  }
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+  <header class="top">
+    <a class="who" href="/">Collin Nerdahl</a>
+    <nav><a href="#chorus">Music video</a><a href="#made">How it is made</a><a href="#song">The song</a></nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>I am more than what I give to all</h1>
+      <p class="lede">That line is from Weight of Creation, a song by my band LIKER JOYAL. Its six members are AI characters. The song says a person is more than what she gives, makes or creates. More than what anyone expects of her. That is true of everyone, and of women most of all. The film grew out of that idea.</p>
+      <p class="sub">So Joyal goes through six eras of art, one change per sung line. My calls as director: the changes follow the musical phrasing, not fast cuts. One main impossible camera move per clip. A camera move must change what we understand or feel. The real payoff is the stillness after the last change.</p>
+    </div>
+    <div>
+      <video class="tall" controls playsinline preload="metadata" poster="/assets/creative/era_poster.jpg" src="/assets/creative/era_tight.mp4"></video>
+      <p class="cap">Every Era Asked Her, 18 seconds, sound on.</p>
+    </div>
+  </section>
+
+  <ol class="eras" aria-label="The same character in six styles">
+    <li><img src="/assets/creative/era_1.jpg" alt="Joyal as an ochre cave painting beside a fire" loading="lazy"><span><b>First</b>Cave painting</span></li>
+    <li><img src="/assets/creative/era_2.jpg" alt="Joyal as a carved Egyptian relief" loading="lazy"><span><b>Then</b>Carved relief</span></li>
+    <li><img src="/assets/creative/era_3.jpg" alt="Her hands holding light, painted in oils" loading="lazy"><span><b>Then</b>Oil and gold</span></li>
+    <li><img src="/assets/creative/era_4.jpg" alt="Joyal as an art nouveau poster" loading="lazy"><span><b>Then</b>Art nouveau</span></li>
+    <li><img src="/assets/creative/era_5.jpg" alt="Joyal as a modern illustration" loading="lazy"><span><b>Then</b>Illustration</span></li>
+    <li><img src="/assets/creative/era_6.jpg" alt="Joyal as a living woman under stage light" loading="lazy"><span><b>Now</b>Alive, on stage</span></li>
+  </ol>
+
+  <section class="block" id="chorus">
+    <div class="split">
+      <div>
+        <video class="tall" controls playsinline preload="metadata" poster="/assets/creative/chorus_poster.jpg" src="/assets/creative/chorus.mp4"></video>
+        <p class="cap">Weight of Creation, first chorus. 44 seconds.</p>
+      </div>
+      <div>
+        <h2>A first chorus edit, and what it taught me</h2>
+        <p>This edit places twelve clips on the strong hits of the song. The cuts land. The playing does not. It does not follow the music.</p>
+        <p style="margin-top:.9rem">AI video does not listen to music. So the rule now is: plan the shots and the movements around the audio.</p>
+        <div class="who-did">
+          <div><h3>What I did</h3><ul><li>Directed the shot plan line by line</li><li>Built the tool that places cuts on the hits</li><li>Chose every cut and rejected the rest</li></ul></div>
+          <div><h3>What AI did</h3><ul><li>Rendered each clip of her playing</li><li>Sang and played the song, in Suno</li><li>Helped me write the tool's code</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="made">
+    <h2>How a band member gets made</h2>
+    <p>Two voices. Six beings. One sound. Each member has to stay the same person in every art and animation style. Identity fixed, style changes. All six now have trained models. Joyal and Liker have been through the most tests.</p>
+    <ol class="steps">
+      <li><h3>Design</h3><p>First I design her, with a written identity card and reference pictures for skin, hair, markings and which hand she plays with.</p></li>
+      <li><video controls muted playsinline preload="metadata" src="/assets/creative/joyal_test.mp4"></video><h3>Train</h3><p>Then I train a character file on my own Mac overnight.</p></li>
+      <li><video controls muted playsinline preload="metadata" src="/assets/creative/liker_test.mp4"></video><h3>Test in motion</h3><p>Liker plays guitar left-handed, and that has been the toughest test. AI image models have likely learned mostly from right-handed players. His trained file draws him left-handed on its own. Flipping a finished clip is not a fix: it puts his tattoos on the wrong side.</p></li>
+      <li><video controls muted playsinline preload="metadata" src="/assets/creative/reject_pair.mp4"></video><h3>Reject what drifts</h3><p>Liker's tattoos change from take to take. So does Joyal's face paint. Faces drift a little from the training photos. Two trained characters in one clip bleed into each other. In one take Joyal came out with lighter skin and tattoos she never had.</p><p>The fix became a rule: one trained character per clip.</p></li>
+    </ol>
+    <p style="margin-top:1.6rem">Next come the non-human members, like Pulse, a four-armed drummer made of fire and stone. Pulse's first problem: the drumsticks vanish mid-take. I have not solved that yet.</p>
+  </section>
+
+  <section class="block" id="song">
+    <div class="song">
+      <img src="/assets/creative/cover.jpg" alt="Cover art for Weight of Creation by LIKER JOYAL" loading="lazy">
+      <div>
+        <h2>Weight of Creation</h2>
+        <p>Suno helped me reconnect with music I lost through my disability.</p>
+        <p>The first LIKER JOYAL release. I make what I would want to use, hear, watch or read.</p>
+        <a class="go" href="https://open.spotify.com/album/2UGh6FlMyUvMS9V3Uj0bTL">Listen on Spotify</a>
+      </div>
+    </div>
+    <p class="tools">Made with Suno for music, Gemini for still images, Phosphene on my own Mac for video, ffmpeg and my own Python tools for editing. My engineering work is on <a href="https://collinnerdahl.com/proof.html">the proof page</a>.</p>
+  </section>
+
+
+  <footer><a href="/">collinnerdahl.com</a> · <a href="/builds.html">Builds</a> · <a href="/proof.html">Proof</a></footer>
+</div>
+</body>
+</html>
