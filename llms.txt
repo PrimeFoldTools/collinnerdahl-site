@@ -1,6 +1,6 @@
 # Collin Nerdahl
 
-> Builds systems and tests them against reality. Fifteen years running a factory floor, over twenty years in the markets, now AI agent systems. Based in Ontario, Canada.
+> Builds systems and tests them against reality. Independent builder. Fifteen years in manufacturing, over twenty years in the markets, now AI agent systems. Based in Ontario, Canada.
 
 ## What he offers
 - Custom systems for discretionary traders, built around how they already trade: https://primefoldtrading.com
@@ -12,7 +12,7 @@
 - Creative page, LIKER JOYAL (my AI band): a music video and how each AI member is made: https://collinnerdahl.com/creative.html
 
 ## Background
-- 2009 to 2024: Active Playground Equipment, from CNC technician to production manager. Sales grew from $650K to over $3M a year. Led the production teams and owned the final check before every job shipped.
+- 2009 to 2024: Active Playground Equipment, from CNC technician to production manager. Company sales rose from about $650K to over $3M a year. Led the production teams and owned the final check before every job shipped.
 - Over twenty years investing: startups, alternative investments, commodities, stocks, crypto, options, real estate.
 - Over nine years trading.
 - Building AI agent systems since 2023.
@@ -22,6 +22,10 @@
 - PrimeFold Trading: TradingView indicators and custom trading systems. https://primefoldtrading.com
 - Hidden Heuristics: essays on the hidden rules we run on. https://hiddenheuristics.substack.com
 - RENU Property Partners: rentals and leasing in and around Sarnia, Ontario, with Priscilla. https://renupropertypartners.ca
+
+## Currently exploring
+- AI reliability, decision tools, adaptive systems, and turning intentions into reality.
+- Open to interesting problems, collaborations and the right fit.
 
 ## Contact
 - Email: primefoldtools@gmail.com
